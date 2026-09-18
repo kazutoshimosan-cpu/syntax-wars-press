@@ -94,6 +94,8 @@ strong{color:var(--cyan);font-weight:700}
 
 /* ── media ── */
 video{width:100%;border:1px solid var(--line);background:#000}
+.yt{position:relative;aspect-ratio:16/9;border:1px solid var(--line);background:#000}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .shot{border:1px solid var(--line);background:var(--panel);border-bottom:1px solid var(--line)}
 .shot:hover{border-color:var(--cyan)}
@@ -176,10 +178,14 @@ li{margin-bottom:8px}
 <section><div class="wrap">
   <p class="kicker">Trailer</p>
   <h2>43 seconds</h2>
-  <video controls preload="metadata" poster="assets/screenshots/thumb/02_simultaneous-reveal.jpg">
-    <source src="assets/trailer.mp4" type="video/mp4">
-  </video>
+  <div class="yt">
+    <iframe src="https://www.youtube-nocookie.com/embed/3DhGVfAaCYQ"
+            title="SYNTAX WARS &mdash; Official Trailer" loading="lazy" allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+  </div>
   <p class="note">1920&times;1080, 60fps. All six fighters and their signature moves.
+    Embeddable on YouTube: <a href="https://youtu.be/3DhGVfAaCYQ">youtu.be/3DhGVfAaCYQ</a> &middot;
     Direct file: <a href="assets/trailer.mp4">assets/trailer.mp4</a> &middot;
     Japanese-language cut (30s): <a href="assets/trailer-ja-30s.mp4">assets/trailer-ja-30s.mp4</a></p>
 </div></section>
